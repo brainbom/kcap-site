@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T19:01:56.028Z",
-  "count": 163,
+  "updated": "2026-12-01T19:54:14.438Z",
+  "count": 166,
   "items": [
     {
       "id": "gokams-51232",
@@ -1251,6 +1251,26 @@
       "kind": "공모"
     },
     {
+      "id": "kawf-19721",
+      "title": "[공고] 예술인 권리보장 법률 자문위원 모집 공고",
+      "org": "한국예술인복지재단",
+      "url": "https://www.kawf.kr/notice/sub01View.do?selIdx=19721",
+      "posted": "2026-12-01",
+      "start": "2026-12-01",
+      "end": "2026-12-10",
+      "who": [
+        "개인"
+      ],
+      "age": null,
+      "tags": [
+        "전체"
+      ],
+      "reg": "전국",
+      "summary": "예술인 권리보장 법률 자문위원 모집 공고 한국예술인복지재단은 예술인의 권리보호 및 피해구제를 위한 전문적인 법률상담과 소송지원을 수행할 예술인 권리보장 법률 자문위원을 다음과 같이 공개 모집합니다. 2026. 12. 1. 한국예술인복지재단 대표이사 1. 모집 대상 ㅇ 예술인 권리보장…",
+      "source": "kawf",
+      "kind": "공모"
+    },
+    {
       "id": "kawf-19711",
       "title": "[공고] 2027년 예술인자녀돌봄지원사업 위탁운영기관 모집 공고",
       "org": "한국예술인복지재단",
@@ -1335,7 +1355,7 @@
       "id": "gokams-4598",
       "title": "2026 공연예술 관람료 지원 비수도권 할인권 사용 기간 연장(~`26.12.14 까지)",
       "org": "예술경영지원센터",
-      "url": "https://www.gokams.or.kr/01_news/notice_view.aspx?Idx=4598&page=1&txtKeyword=&ddlKeyfield=T",
+      "url": "https://www.gokams.or.kr/01_news/notice_view.aspx?Idx=4598&page=2&txtKeyword=&ddlKeyfield=T",
       "posted": "2026-11-16",
       "start": "",
       "end": "2026-12-14",
@@ -1353,7 +1373,7 @@
       "id": "gokams-4599",
       "title": "2026 공연예술 데이터 포럼 개최(12.15(화) 14:00)",
       "org": "예술경영지원센터",
-      "url": "https://www.gokams.or.kr/01_news/notice_view.aspx?Idx=4599&page=1&txtKeyword=&ddlKeyfield=T",
+      "url": "https://www.gokams.or.kr/01_news/notice_view.aspx?Idx=4599&page=2&txtKeyword=&ddlKeyfield=T",
       "posted": "2026-11-17",
       "start": "",
       "end": "2026-12-15",
@@ -1366,6 +1386,24 @@
       "summary": "2026 공연예술 데이터 포럼 개최(12.15(화) 14:00)",
       "source": "gokams",
       "kind": "공지"
+    },
+    {
+      "id": "gokams-4611",
+      "title": "2027년 아트페어 활성화 지원 사업 1차 공모(~12/15(화) 17:00)",
+      "org": "예술경영지원센터",
+      "url": "https://www.gokams.or.kr/01_news/notice_view.aspx?Idx=4611&page=1&txtKeyword=&ddlKeyfield=T",
+      "posted": "2026-12-01",
+      "start": "",
+      "end": "2026-12-15",
+      "who": [],
+      "age": null,
+      "tags": [
+        "시각"
+      ],
+      "reg": "전국",
+      "summary": "2027년 아트페어 활성화 지원 사업 1차 공모(~12/15(화) 17:00)",
+      "source": "gokams",
+      "kind": "공모"
     },
     {
       "id": "gokams-51471",
@@ -1464,6 +1502,27 @@
       "kind": "공모"
     },
     {
+      "id": "ncas-4609",
+      "title": "2027 공연예술 플랫폼 후속지원",
+      "org": "예술경영지원센터",
+      "url": "https://www.gokams.or.kr/01_news/notice_view.aspx?Idx=4609&page=1&txtKeyword=&ddlKeyfield=T",
+      "posted": "",
+      "start": "2026-12-01",
+      "end": "2026-12-19",
+      "who": [
+        "개인",
+        "단체"
+      ],
+      "age": null,
+      "tags": [
+        "공연"
+      ],
+      "reg": "전국",
+      "summary": "예술경영지원센터 · 대상 단체/개인 · 분야 연극/무용/전통예술/다원예술/음악 · 진행중",
+      "source": "ncas",
+      "kind": "공모"
+    },
+    {
       "id": "gokams-51281",
       "title": "2027 선릉아트홀 제7회 영아티스트 콘서트 [샘이맑은소리] 출연자 공개모집",
       "org": "선릉아트홀",
@@ -1522,7 +1581,7 @@
         "문학"
       ],
       "reg": "전국",
-      "summary": "(재)인천문화재단 · 대상 단체/개인 · 분야 음악/시각예술/연극/문학/문화일반/전통예술/무용 · 예정",
+      "summary": "(재)인천문화재단 · 대상 단체/개인 · 분야 음악/시각예술/연극/문학/문화일반/전통예술/무용 · 진행중",
       "source": "ncas",
       "kind": "공모"
     },
@@ -1588,6 +1647,27 @@
       "kind": "공모"
     },
     {
+      "id": "ncas-1e29a8a861",
+      "title": "2027 어울림 한국문화페스티벌 대학지원 사업",
+      "org": "한국국제문화교류진흥원",
+      "url": "(홈페이지 url 추가)",
+      "posted": "",
+      "start": "2026-12-01",
+      "end": "2027-01-31",
+      "who": [
+        "개인",
+        "단체"
+      ],
+      "age": null,
+      "tags": [
+        "전체"
+      ],
+      "reg": "전국",
+      "summary": "한국국제문화교류진흥원 · 대상 단체/개인 · 분야 예술일반 · 진행중",
+      "source": "ncas",
+      "kind": "공모"
+    },
+    {
       "id": "gokams-51430",
       "title": "제5회 국민일보 아르브뤼미술상 공모 수상자 발표",
       "org": "국민일보",
@@ -1606,6 +1686,44 @@
       "kind": "공모"
     },
     {
+      "id": "kawf-19722",
+      "title": "[공고] 2027년 제1차 한국예술인복지재단 직원 채용 필기전형 합격자 공고",
+      "org": "한국예술인복지재단",
+      "url": "https://www.kawf.kr/notice/sub01View.do?selIdx=19722",
+      "posted": "2026-12-01",
+      "start": "",
+      "end": "",
+      "who": [
+        "개인"
+      ],
+      "age": null,
+      "tags": [
+        "전체"
+      ],
+      "reg": "전국",
+      "summary": "[공고] 2027년 제1차 한국예술인복지재단 직원 채용 필기전형 합격자 공고",
+      "source": "kawf",
+      "kind": "공지"
+    },
+    {
+      "id": "arte-BRD_ID0084131",
+      "title": "2026 전국민 회고록 쓰기 성과전시 <사사(私史)로운 기억들, 모두의 서사가 되다> 전시 및 특별 대담 프로그램 안내",
+      "org": "한국문화예술교육진흥원",
+      "url": "https://arte.or.kr/information/notice/Notice_BoardView.do?board_id=BRD_ID0084131",
+      "posted": "2026-12-01",
+      "start": "",
+      "end": "",
+      "who": [],
+      "age": null,
+      "tags": [
+        "시각"
+      ],
+      "reg": "전국",
+      "summary": "한국문화예술교육진흥원 공지 · 인문문화확산팀",
+      "source": "arte",
+      "kind": "공지"
+    },
+    {
       "id": "kawf-19719",
       "title": "[안내] 2026년 생활안정자금 융자 사업 마감 안내",
       "org": "한국예술인복지재단",
@@ -1622,6 +1740,24 @@
       "summary": "[안내] 2026년 생활안정자금 융자 사업 마감 안내",
       "source": "kawf",
       "kind": "공지"
+    },
+    {
+      "id": "gokams-4609",
+      "title": "2027 공연예술 플랫폼 후속지원 공모",
+      "org": "예술경영지원센터",
+      "url": "https://www.gokams.or.kr/01_news/notice_view.aspx?Idx=4609&page=1&txtKeyword=&ddlKeyfield=T",
+      "posted": "2026-11-30",
+      "start": "",
+      "end": "",
+      "who": [],
+      "age": null,
+      "tags": [
+        "공연"
+      ],
+      "reg": "전국",
+      "summary": "2027 공연예술 플랫폼 후속지원 공모 공고문(0).pdf (양식) 2027 공연예술 플랫폼 후속지원 공모신청서(0).hwp 국가문화예술지원시스템(NCAS) 바로가기 문의(재)예술경영지원센터 공연해외진출팀 전화02-708-2275 이메일csk@gokams.or.kr 2026 한국미술…",
+      "source": "gokams",
+      "kind": "공모"
     },
     {
       "id": "arte-BRD_ID0084127",
@@ -1842,7 +1978,7 @@
         "콘텐츠"
       ],
       "reg": "전국",
-      "summary": "2026 아트코리아랩 오픈 웰커밍데이 AI 시대, 예술기업은 어떤 경험을 만들어야 하는가 (재)예술경영지원센터 아트코리아랩은 AI 시대 예술기업이 나아갈 방향을 함께 모색하고자 「2026 아트코리아랩 오픈 웰커밍데이」를 개최합니다. 이번 행사에서는 KAIST 정재승 교수를 모시고, 뇌…",
+      "summary": "2026 아트코리아랩 오픈 웰커밍데이 참가신청이 조기 마감되었습니다. 많은 관심 주셔서 감사합니다. 2026 아트코리아랩 오픈 웰커밍데이 AI 시대, 예술기업은 어떤 경험을 만들어야 하는가 (재)예술경영지원센터 아트코리아랩은 AI 시대 예술기업이 나아갈 방향을 함께 모색하고자 「202…",
       "source": "gokams",
       "kind": "공모"
     },
@@ -2389,26 +2525,6 @@
       "kind": "공지"
     },
     {
-      "id": "kawf-19693",
-      "title": "[공고] 2026년 제6차 한국예술인복지재단 직원 채용 최종합격자 공고",
-      "org": "한국예술인복지재단",
-      "url": "https://www.kawf.kr/notice/sub01View.do?selIdx=19693",
-      "posted": "2026-10-21",
-      "start": "",
-      "end": "",
-      "who": [
-        "개인"
-      ],
-      "age": null,
-      "tags": [
-        "전체"
-      ],
-      "reg": "전국",
-      "summary": "[공고] 2026년 제6차 한국예술인복지재단 직원 채용 최종합격자 공고",
-      "source": "kawf",
-      "kind": "공지"
-    },
-    {
       "id": "kawf-19694",
       "title": "[공고] 한국예술인복지재단 2027년 제1차 직원 채용 공고(정규직, 계약직)",
       "org": "한국예술인복지재단",
@@ -2443,26 +2559,6 @@
       ],
       "reg": "전국",
       "summary": "[안내] 2026년 생활안정자금 융자 사업 안내(상시 운영)",
-      "source": "kawf",
-      "kind": "공지"
-    },
-    {
-      "id": "kawf-19692",
-      "title": "[공고]「2027년 예술인 전세자금 융자 사업 권리조사 업무 용역」입찰 공고",
-      "org": "한국예술인복지재단",
-      "url": "https://www.kawf.kr/notice/sub01View.do?selIdx=19692",
-      "posted": "2026-10-20",
-      "start": "",
-      "end": "",
-      "who": [
-        "개인"
-      ],
-      "age": null,
-      "tags": [
-        "전체"
-      ],
-      "reg": "전국",
-      "summary": "[공고]「2027년 예술인 전세자금 융자 사업 권리조사 업무 용역」입찰 공고",
       "source": "kawf",
       "kind": "공지"
     },
@@ -2791,24 +2887,6 @@
       "kind": "공지"
     },
     {
-      "id": "gokams-4395",
-      "title": "[중요] (재)예술경영지원센터 직원 사칭으로 인한 피해 주의 안내",
-      "org": "예술경영지원센터",
-      "url": "https://www.gokams.or.kr/01_news/notice_view.aspx?Idx=4395&page=2&txtKeyword=&ddlKeyfield=T",
-      "posted": "2026-04-01",
-      "start": "",
-      "end": "",
-      "who": [],
-      "age": null,
-      "tags": [
-        "전체"
-      ],
-      "reg": "전국",
-      "summary": "[중요] (재)예술경영지원센터 직원 사칭으로 인한 피해 주의 안내",
-      "source": "gokams",
-      "kind": "공지"
-    },
-    {
       "id": "kawf-19294",
       "title": "[안내] 신속한 심의를 위한 예술활동증명 제도 운영 안내",
       "org": "한국예술인복지재단",
@@ -2824,24 +2902,6 @@
       "reg": "전국",
       "summary": "[안내] 신속한 심의를 위한 예술활동증명 제도 운영 안내",
       "source": "kawf",
-      "kind": "공지"
-    },
-    {
-      "id": "gokams-4334",
-      "title": "2026 아트코리아랩 비즈센터 아트부스트 강연 안내",
-      "org": "예술경영지원센터",
-      "url": "https://www.gokams.or.kr/01_news/notice_view.aspx?Idx=4334&page=2&txtKeyword=&ddlKeyfield=T",
-      "posted": "2026-02-10",
-      "start": "",
-      "end": "",
-      "who": [],
-      "age": null,
-      "tags": [
-        "전체"
-      ],
-      "reg": "전국",
-      "summary": "2026 아트코리아랩 비즈센터 아트부스트 강연 안내",
-      "source": "gokams",
       "kind": "공지"
     },
     {
